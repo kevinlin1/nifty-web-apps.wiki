@@ -14,20 +14,20 @@ In this tutorial, we'll **use, modify, and create** ([Lytle et al. 2019](https:/
 
 The [Autocomplete web app][] takes a string prefix and displays the list of matches on top of Google Maps. Compare the web app with the desktop app and the console app.
 
-Web app
-: ![Autocomplete web app](autocomplete-web.png)
+## Web app
+![Autocomplete web app](autocomplete-web.png)
 
-Desktop app ([Wayne 2016][])
-: ![Autocomplete desktop app](autocomplete-gui.png)
+## Desktop app ([Wayne 2016][])
+![Autocomplete desktop app](autocomplete-gui.png)
 
-Console app
-: ```
-  Query: Sea
-  608660 Seattle, Washington, United States
-  33025 Seaside, California, United States
-  26909 SeaTac, Washington, United States
-  24168 Seal Beach, California, United States
-  22858 Searcy, Arkansas, United States
+## Console app
+```
+Query: Sea
+608660 Seattle, Washington, United States
+33025 Seaside, California, United States
+26909 SeaTac, Washington, United States
+24168 Seal Beach, California, United States
+22858 Searcy, Arkansas, United States
 
-  Query:
-  ```
+Query:
+```
